@@ -18,7 +18,7 @@ customers it will miss.
 | Correct under concurrency | A partial unique index allows one published plan per vehicle and day. A test publishes from [20 threads at once](#one-published-plan-per-vehicle-per-day) against a real PostgreSQL |
 | Built for bad connections | Driver reports can arrive late, twice or out of order. [What actually happened](#what-actually-happened) |
 | Security | Signed tokens that can still be revoked, three roles, ownership checks, rate-limited sign-in. [Who may do what](#who-may-do-what) |
-| Tests | 172 unit tests and 141 integration tests on Testcontainers, including ArchUnit rules for the module boundaries. CI runs all of them |
+| Tests | 185 unit tests and 162 integration tests on Testcontainers, including ArchUnit rules for the module boundaries. CI runs all of them |
 | Where to start reading | [`RouteEvaluator`](src/main/java/dev/zeralius/clowder/planning/feasibility/RouteEvaluator.java) decides whether a route is allowed, [`HeuristicSolver`](src/main/java/dev/zeralius/clowder/planning/solver/HeuristicSolver.java) searches for one, and [`PlanPublisher`](src/main/java/dev/zeralius/clowder/planning/plan/domain/PlanPublisher.java) handles the publish race |
 
 ## Quick start
@@ -488,8 +488,8 @@ park turns into a delivery.
 ## Building and testing
 
 ```bash
-./mvnw test     # 172 unit tests, no Docker needed
-./mvnw verify   # the above plus 141 integration tests on Testcontainers, needs Docker
+./mvnw test     # 185 unit tests, no Docker needed
+./mvnw verify   # the above plus 162 integration tests on Testcontainers, needs Docker
 ```
 
 The name decides which plugin runs a test. A `*Test` class runs under Surefire and must not touch a
