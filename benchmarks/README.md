@@ -11,7 +11,7 @@ unreachable and SINTEF's `solomon-100.zip` turned out to be incomplete, so these
 <https://github.com/irb-lab/py-ga-vrptw> under `data/text/`. I checked them against the canonical
 values before using them: R101 has 25 vehicles of capacity 200, a depot at (35, 35) with a horizon
 of 230, and customer 1 reads `41 49 10 161 171 10`. All 56 parse, and all 56 solve to a distance
-near their published best-known, eight of them exactly. These are Solomon's research data, not mine.
+near their published best-known, nine of them exactly. These are Solomon's research data, not mine.
 
 Any `.txt` file anywhere under `solomon-100/` gets picked up, and the instance name is read from the
 first line of the file rather than from the filename. The expected shape is the published one:
