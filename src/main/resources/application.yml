@@ -2,7 +2,7 @@ spring:
   application:
     name: clowder
   datasource:
-    url: jdbc:postgresql://localhost:5432/clowder_db
+    url: jdbc:postgresql://localhost:${CLOWDER_DB_PORT:5432}/clowder_db
     username: clowder_user
     password: clowder_password
   jpa:

@@ -1,10 +1,11 @@
 services:
   postgres:
-    image: "postgres:latest"
-    container_name: clowder-db
+    # The major version the tests run against. Not `latest`: from 18 on the image refuses to start
+    # with a volume mounted at the path below.
+    image: "postgres:17"
 
     ports:
-      - 5432:5432
+      - "${CLOWDER_DB_PORT:-5432}:5432"
 
     environment:
       POSTGRES_USER: clowder_user
